@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tatiana Lepina-Lavrinovich – Senior software engineer and machine learning</title>
+<meta name="description" content="Tatiana Lepina-Lavrinovich – senior software engineer (15+ years, C# and .NET) and Master of Data Science student at QUT working on machine learning.">
+<meta name="author" content="Tatiana Lepina-Lavrinovich">
+<link rel="canonical" href="https://lepina-lavrinovich.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://lepina-lavrinovich.github.io/">
+<meta property="og:title" content="Tatiana Lepina-Lavrinovich – Senior software engineer and machine learning">
+<meta property="og:description" content="15+ years building software in C# and .NET, now adding machine learning, deep learning and generative AI. Master of Data Science at QUT, exploring bioinformatics.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Tatiana Lepina-Lavrinovich",
+  "url": "https://lepina-lavrinovich.github.io/",
+  "jobTitle": "Senior software engineer",
+  "description": "Senior software engineer with more than 15 years of experience in C# and .NET, completing a Master of Data Science at Queensland University of Technology (QUT) and interested in bioinformatics.",
+  "knowsAbout": ["Software engineering", "Software architecture", "C#", ".NET", "Python", "Machine learning", "Deep learning", "Natural language processing", "Transformer models", "Generative AI", "AI agents", "PyTorch", "scikit-learn", "Spectral analysis", "Physics", "Chemistry", "Bioinformatics", "SQL Server", "AWS", "Microsoft Azure", "System integration", "Applied mathematics", "Business process management", "Classical singing"],
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Queensland University of Technology"},
+  "sameAs": ["https://github.com/Lepina-Lavrinovich"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1e1b4b;
+    --soft: #4b4870;
+    --paper: #fafaff;
+    --line: #e4e2f3;
+    --violet: #6d28d9;
+    --teal: #0e9594;
+    --coral: #e5484d;
+    --sun: #f0a719;
+    --leaf: #2f9e5b;
+    --sky: #2b6cd4;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  h1, h2, h3 { font-family: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif; line-height: 1.1; }
+  a { color: var(--violet); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .nowrap { white-space: nowrap; }
+
+  /* Hero: the one bold moment — a living spectrum */
+  .hero { position: relative; overflow: hidden; background: var(--ink); color: #fff; }
+  .hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .hero .wrap { position: relative; padding-top: 96px; padding-bottom: 150px; }
+  .hero h1 { font-size: clamp(2.6rem, 7.5vw, 5.6rem); font-weight: 800; letter-spacing: -0.03em; margin: 0 0 22px; max-width: 12ch; }
+  .hero .lead { font-size: clamp(1.1rem, 2.2vw, 1.35rem); max-width: 34em; margin: 0 0 18px; color: #e8e6ff; }
+  .typed { font-family: "Bricolage Grotesque", sans-serif; font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 600; margin: 0 0 34px; color: #fff; min-height: 1.3em; }
+  .typed span { color: var(--sun); border-right: 3px solid var(--sun); padding-right: 4px; }
+  .hero nav { display: flex; flex-wrap: wrap; gap: 12px; }
+  .hero nav a { color: var(--ink); background: #fff; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 999px; }
+  .hero nav a.ghost { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.55); }
+
+  /* Facts strip */
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: -64px; position: relative; background: #fff; border-radius: 22px; box-shadow: 0 18px 50px rgba(30,27,75,.16); }
+  .facts div { padding: 24px 22px; }
+  .facts div + div { border-left: 1px solid var(--line); }
+  .facts b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 2.3rem; font-weight: 800; line-height: 1; margin-bottom: 6px; }
+  .facts div:nth-child(1) b { color: var(--violet); }
+  .facts div:nth-child(2) b { color: var(--teal); }
+  .facts div:nth-child(3) b { color: var(--coral); }
+  .facts div:nth-child(4) b { color: var(--sun); }
+  .facts span { color: var(--soft); font-size: .95rem; }
+
+  section.block { padding: 72px 0 8px; }
+  section.block h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; letter-spacing: -0.02em; margin: 0 0 22px; }
+  .two { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: start; }
+  .prose p { margin: 0 0 16px; max-width: 38em; }
+
+  /* Research */
+  .research { background: linear-gradient(135deg, #efeaff, #e3f7f5); border-radius: 28px; padding: 40px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center; }
+  .research h3 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 6px 0 14px; letter-spacing: -0.01em; }
+  .research .meta { color: var(--violet); font-weight: 700; margin: 0; }
+  .research p { margin: 0 0 14px; }
+  .seq { font-family: "Bricolage Grotesque", sans-serif; font-weight: 600; letter-spacing: .12em; font-size: 1.05rem; color: var(--ink); word-break: break-all; margin: 0 0 10px; }
+  .seq i { font-style: normal; }
+  .bars { display: flex; align-items: flex-end; gap: 4px; height: 120px; }
+  .bars span { flex: 1; border-radius: 4px 4px 0 0; background: var(--teal); }
+
+  /* Skills */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+  .filters button { font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer; border: 2px solid var(--line); background: #fff; color: var(--ink); padding: 7px 14px; border-radius: 999px; }
+  .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .skill-group { margin: 0 0 20px; }
+  .skill-group h3 { font-size: 1.15rem; margin: 0 0 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+  .chips li { padding: 5px 12px; border-radius: 10px; font-size: .95rem; font-weight: 500; background: var(--c-bg); color: var(--c-ink); }
+  .skill-group[hidden] { display: none; }
+  .g-ml { --c-bg: #ede7ff; --c-ink: #4c1d95; }
+  .g-lang { --c-bg: #e0f4f3; --c-ink: #0b5e5d; }
+  .g-net { --c-bg: #e6eeff; --c-ink: #1d4ea3; }
+  .g-web { --c-bg: #ffe9e9; --c-ink: #a1262b; }
+  .g-cloud { --c-bg: #fff3dc; --c-ink: #8a5a00; }
+  .g-data { --c-bg: #e4f5ea; --c-ink: #1d6b3c; }
+  .g-db { --c-bg: #eceaf6; --c-ink: #37336b; }
+  .g-tools { --c-bg: #f1f1f1; --c-ink: #333; }
+  .g-math { --c-bg: #fdeaf4; --c-ink: #8b1f5a; }
+  .count { color: var(--soft); margin: -8px 0 20px; }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; list-style: none; padding: 0; margin: 0; }
+  .projects li { display: grid; grid-template-columns: 52px 1fr; gap: 14px; }
+  .projects .ico { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; font-size: 1.6rem; }
+  .projects h3 { font-size: 1.2rem; margin: 4px 0 6px; }
+  .projects p { margin: 0; color: var(--soft); }
+
+  .industries { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
+  .industries li { background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 6px 14px; font-weight: 500; }
+
+  .edu { list-style: none; padding: 0; margin: 0; }
+  .edu li { padding: 14px 0 14px 22px; border-left: 3px solid var(--line); position: relative; }
+  .edu li::before { content: ""; position: absolute; left: -8px; top: 22px; width: 13px; height: 13px; border-radius: 50%; background: var(--violet); }
+  .edu li:nth-child(2)::before { background: var(--teal); }
+  .edu li:nth-child(3)::before { background: var(--coral); }
+  .edu li:nth-child(4)::before { background: var(--sun); }
+  .edu b { display: block; font-size: 1.08rem; }
+  .edu span { color: var(--soft); }
+
+  .life { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .life div { border-radius: 22px; padding: 26px; color: #fff; }
+  .life div:nth-child(1) { background: var(--violet); }
+  .life div:nth-child(2) { background: var(--leaf); }
+  .life div:nth-child(3) { background: var(--sky); }
+  .life .e { font-size: 2.2rem; line-height: 1; }
+  .life h3 { font-size: 1.35rem; margin: 14px 0 6px; }
+  .life p { margin: 0; color: rgba(255,255,255,.9); }
+
+  footer { margin-top: 80px; padding: 28px 0 40px; border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; }
+
+  @media (max-width: 820px) {
+    .two, .research { grid-template-columns: 1fr; }
+    .research { padding: 28px; }
+    .projects, .life { grid-template-columns: 1fr; }
+    .facts { grid-template-columns: repeat(2, 1fr); }
+    .facts div:nth-child(3) { border-left: 0; }
+    .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+  @media (max-width: 520px) {
+    .hero .wrap { padding-top: 64px; padding-bottom: 120px; }
+    .facts b { font-size: 1.9rem; }
+    section.block { padding-top: 56px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .typed span { border-right: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <canvas id="spectrum" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1>Tatiana <span class="nowrap">Lepina-Lavrinovich</span></h1>
+    <p class="lead">Senior software engineer with more than 15 years in C# and .NET, now adding machine learning, deep learning and generative AI through a Master of Data Science at QUT.</p>
+    <p class="typed">I build <span id="typed">web applications</span></p>
+    <nav aria-label="Page sections">
+      <a href="#research">Bioinformatics</a>
+      <a href="#skills" class="ghost">Skills</a>
+      <a href="#projects" class="ghost">Projects</a>
+      <a href="https://github.com/Lepina-Lavrinovich" class="ghost">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="facts">
+    <div><b>15+</b><span>years building software</span></div>
+    <div><b>9</b><span>programming languages</span></div>
+    <div><b>10</b><span>industries</span></div>
+    <div><b>Grade 7</b><span>classical voice, Trinity College London</span></div>
+  </div>
+
+  <section class="block two" id="about">
+    <div class="prose">
+      <h2>Hello!</h2>
+      <p>I design and deliver enterprise and industrial software in C# and .NET, often as a senior developer or architect. My work covers web and Windows desktop applications, system integration and data synchronisation, SQL Server engineering and reporting, and cloud services on AWS and Microsoft Azure.</p>
+      <p>I am completing a Master of Data Science at Queensland University of Technology (QUT), adding machine learning, deep learning, natural language processing and generative AI to a strong software engineering foundation. I am also exploring bioinformatics.</p>
+    </div>
+    <div class="prose">
+      <h2>Where I have worked</h2>
+      <p>In Australia and internationally, on software for shops, restaurants, lenders, car parks, builders and accountants, as well as media, electronics, healthcare and education organisations.</p>
+      <ul class="industries" aria-label="Industries">
+        <li>🛍️ Retail</li><li>🍽️ Hospitality</li><li>💳 Financial technology</li><li>🚗 Parking</li><li>📊 ERP and accounting</li><li>🏗️ Building information modelling</li><li>🎬 Media</li><li>📱 Consumer electronics</li><li>🏥 Healthcare</li><li>🎓 Education</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="research">
+    <h2>What I am exploring</h2>
+    <div class="research">
+      <div>
+        <h3>Bioinformatics</h3>
+        <p>Right now I am curious about bioinformatics: how machine learning can read biological sequences such as proteins, and how the physics and chemistry of amino acids can become features that a model and a person can both understand.</p>
+        <p>It brings together the things I enjoy most: mathematics, spectral analysis, chemistry and code.</p>
+      </div>
+      <div aria-hidden="true">
+        <p class="seq" id="seq">MSEQNTLKAVGRWPHDEYIAKF</p>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <h2>Skills</h2>
+    <div class="filters" role="group" aria-label="Filter skills">
+      <button type="button" data-f="all" aria-pressed="true">Everything</button>
+      <button type="button" data-f="g-ml" aria-pressed="false">Machine learning and AI</button>
+      <button type="button" data-f="g-lang" aria-pressed="false">Languages</button>
+      <button type="button" data-f="g-net" aria-pressed="false">.NET and desktop</button>
+      <button type="button" data-f="g-web" aria-pressed="false">Web</button>
+      <button type="button" data-f="g-cloud" aria-pressed="false">Cloud</button>
+      <button type="button" data-f="g-data" aria-pressed="false">Integration</button>
+      <button type="button" data-f="g-db" aria-pressed="false">Databases and reporting</button>
+      <button type="button" data-f="g-tools" aria-pressed="false">Tools</button>
+      <button type="button" data-f="g-math" aria-pressed="false">Mathematics and sciences</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+
+    <div class="skill-group g-ml">
+      <h3>Machine learning and AI</h3>
+      <ul class="chips">
+        <li>Machine learning</li><li>Deep learning</li><li>Transformer models</li><li>Natural language processing</li><li>BERT</li><li>T5</li><li>LSTMs</li><li>Machine learning at scale</li><li>Clustering</li><li>Dimensionality reduction</li><li>Statistical testing</li><li>Model evaluation</li><li>Generative AI</li><li>AI agents</li><li>Interpretable features</li><li>PyTorch</li><li>scikit-learn</li><li>NumPy</li><li>Pandas</li><li>Amazon Bedrock</li>
+      </ul>
+    </div>
+    <div class="skill-group g-lang">
+      <h3>Languages</h3>
+      <ul class="chips">
+        <li>C#</li><li>Python</li><li>VB.NET</li><li>T-SQL</li><li>JavaScript</li><li>TypeScript</li><li>PHP</li><li>VB6</li><li>VBA</li>
+      </ul>
+    </div>
+    <div class="skill-group g-net">
+      <h3>.NET and desktop</h3>
+      <ul class="chips">
+        <li>.NET</li><li>.NET Core</li><li>ASP.NET Core</li><li>ASP.NET MVC</li><li>Web API</li><li>Entity Framework</li><li>LINQ</li><li>WPF</li><li>Windows Forms</li><li>Infragistics</li><li>Telerik</li><li>AutoCAD .NET API</li><li>gRPC</li><li>Quartz.NET</li>
+      </ul>
+    </div>
+    <div class="skill-group g-web">
+      <h3>Web</h3>
+      <ul class="chips">
+        <li>React</li><li>Angular</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>RESTful APIs</li>
+      </ul>
+    </div>
+    <div class="skill-group g-cloud">
+      <h3>Cloud</h3>
+      <ul class="chips">
+        <li>AWS Lambda</li><li>API Gateway</li><li>EC2</li><li>ECS</li><li>S3</li><li>DynamoDB</li><li>SQS</li><li>EventBridge</li><li>Cognito</li><li>CloudFront</li><li>Azure Functions</li><li>Azure App Service</li><li>Azure Storage</li><li>Azure Queues</li><li>Serverless architecture</li><li>Event-driven architecture</li><li>Containers</li>
+      </ul>
+    </div>
+    <div class="skill-group g-data">
+      <h3>Integration and data</h3>
+      <ul class="chips">
+        <li>System integration</li><li>Data synchronisation</li><li>Data migration</li><li>Event-driven processing</li><li>Background processing</li><li>Job scheduling</li><li>ERP integration</li>
+      </ul>
+    </div>
+    <div class="skill-group g-db">
+      <h3>Databases and reporting</h3>
+      <ul class="chips">
+        <li>SQL Server</li><li>PostgreSQL</li><li>MySQL</li><li>Firebird</li><li>Cosmos DB</li><li>Stored procedures</li><li>SSRS</li><li>Power BI</li><li>Crystal Reports</li>
+      </ul>
+    </div>
+    <div class="skill-group g-tools">
+      <h3>Tools and practices</h3>
+      <ul class="chips">
+        <li>Git</li><li>GitHub</li><li>Bitbucket</li><li>CI/CD pipelines</li><li>Docker</li><li>Azure DevOps</li><li>TFS</li><li>Octopus Deploy</li><li>Jira</li><li>NUnit</li><li>xUnit</li><li>Agile (Scrum)</li>
+      </ul>
+    </div>
+    <div class="skill-group g-math">
+      <h3>Mathematics and sciences</h3>
+      <ul class="chips">
+        <li>Applied mathematics</li><li>Linear algebra</li><li>Calculus</li><li>Differential equations</li><li>Probability theory</li><li>Statistics</li><li>Numerical methods</li><li>Fourier and spectral analysis</li><li>Signal processing</li><li>Mathematical modelling and simulation</li><li>Physics</li><li>Physics of signals</li><li>Chemistry</li><li>Physicochemical properties of proteins</li><li>Bioinformatics</li><li>Business process management</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <h2>Things I have built</h2>
+    <ul class="projects">
+      <li><span class="ico" style="background:#ffe9e9">🍽️</span><div><h3>Menus on tablets</h3><p>An electronic menu system for restaurants, bars and clubs, running on tablets in venues and on large kitchen screens, with an analytics dashboard and .NET Core Web API services on Azure and Cosmos DB.</p></div></li>
+      <li><span class="ico" style="background:#e6eeff">🚗</span><div><h3>Car park management</h3><p>A complete car park management system, from the database to the user interface: C#, ASP.NET MVC, Quartz.NET, MySQL and AWS.</p></div></li>
+      <li><span class="ico" style="background:#e4f5ea">💳</span><div><h3>Credit decisions in real time</h3><p>Real-time credit decisioning systems, and a SaaS platform for income verification built in a team of five with ASP.NET Web API, Entity Framework, PostgreSQL and AWS SQS.</p></div></li>
+      <li><span class="ico" style="background:#fff3dc">🛋️</span><div><h3>Every store in a national retail chain</h3><p>An iPad application used in every store across a national network, the store server application behind it, and business rules rescued from legacy VB6 modules for a migration.</p></div></li>
+      <li><span class="ico" style="background:#ede7ff">🏗️</span><div><h3>Tools for building design</h3><p>WPF desktop tools and plugins for a building information modelling platform, with 3D visualisation, real-time data syncing and gRPC.</p></div></li>
+      <li><span class="ico" style="background:#e0f4f3">📐</span><div><h3>From drawing to quote</h3><p>A tool on the AutoCAD .NET API that reads client drawings, counts the cuts needed and sends the data straight into the ERP for quoting.</p></div></li>
+      <li><span class="ico" style="background:#fdeaf4">🔄</span><div><h3>ERP that talks to everything</h3><p>Customised ERP systems and synchronised them with clients&rsquo; own software and an online store, for nearly 500 ERP and accounting clients.</p></div></li>
+          </ul>
+  </section>
+
+  <section class="block" id="education">
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><b>Master of Data Science</b><span>Queensland University of Technology (QUT), coursework completed</span></li>
+      <li><b>Graduate Certificate in Business Process Management</b><span>Queensland University of Technology (QUT), 2025</span></li>
+      <li><b>Specialist Degree in Applied Mathematics</b><span>5.5 years, Master&rsquo;s equivalent</span></li>
+      <li><b>Certificate in Music Performance, Classical Voice, Grade 7</b><span>Trinity College London</span></li>
+    </ul>
+  </section>
+
+  <section class="block" id="life">
+    <h2>Away from the keyboard</h2>
+    <div class="life">
+      <div><p class="e">🎶</p><h3>Classical singing</h3><p>Trained classical voice, Grade 7 with Trinity College London.</p></div>
+      <div><p class="e">🥾</p><h3>Hiking</h3><p>Trails, hills and long days outdoors.</p></div>
+      <div><p class="e">⛵</p><h3>Sailing</h3><p>Wind, water and a good knot.</p></div>
+    </div>
+  </section>
+
+  <footer>&copy; 2026 Tatiana Lepina-Lavrinovich. Find me on <a href="https://github.com/Lepina-Lavrinovich">GitHub</a>.</footer>
+</main>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Typed line
+  var words = ['web applications', 'desktop tools', 'system integrations', 'cloud services', 'machine learning models'];
+  var el = document.getElementById('typed');
+  if (el && !reduce) {
+    var w = 0, i = words[0].length, del = true;
+    setTimeout(function tick() {
+      var word = words[w];
+      if (del) { i--; if (i <= 0) { del = false; w = (w + 1) % words.length; } }
+      else { i++; if (i >= words[w].length) { del = true; el.textContent = words[w]; return setTimeout(tick, 1800); } }
+      el.textContent = words[w].slice(0, Math.max(i, 0));
+      setTimeout(tick, del ? 35 : 70);
+    }, 2200);
+  }
+
+  // Hero spectrum
+  var c = document.getElementById('spectrum');
+  if (c && c.getContext) {
+    var ctx = c.getContext('2d'), cols = ['#6d28d9', '#0e9594', '#e5484d', '#f0a719'];
+    function draw(t) {
+      var dpr = window.devicePixelRatio || 1, W = c.clientWidth, H = c.clientHeight;
+      if (c.width !== W * dpr) { c.width = W * dpr; c.height = H * dpr; }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      var n = Math.max(24, Math.floor(W / 18)), bw = W / n;
+      for (var k = 0; k < n; k++) {
+        var x = k / n;
+        var v = 0.5 + 0.25 * Math.sin(x * 9 + t * 0.0011) + 0.18 * Math.sin(x * 23 - t * 0.0017) + 0.07 * Math.sin(x * 57 + t * 0.003);
+        var h = Math.max(6, v * H * 0.42);
+        ctx.globalAlpha = 0.55;
+        ctx.fillStyle = cols[k % 4];
+        ctx.fillRect(k * bw + 2, H - h, bw - 4, h);
+      }
+      if (!reduce) requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+  }
+
+  // Research bars from the sequence
+  var bars = document.getElementById('bars'), seq = document.getElementById('seq').textContent;
+  var hyd = {A:1.8,R:-4.5,N:-3.5,D:-3.5,C:2.5,Q:-3.5,E:-3.5,G:-0.4,H:-3.2,I:4.5,L:3.8,K:-3.9,M:1.9,F:2.8,P:-1.6,S:-0.8,T:-0.7,W:-0.9,Y:-1.3,V:4.2};
+  for (var j = 0; j < seq.length; j++) {
+    var s = document.createElement('span'), v = hyd[seq[j]] || 0;
+    s.style.height = (20 + (v + 4.5) / 9 * 80) + '%';
+    s.style.background = v > 0 ? '#0e9594' : '#6d28d9';
+    bars.appendChild(s);
+  }
+
+  // Skill filters
+  var btns = document.querySelectorAll('.filters button'), groups = document.querySelectorAll('.skill-group'), count = document.getElementById('count');
+  function apply(f) {
+    var total = 0;
+    groups.forEach(function (g) {
+      var show = f === 'all' || g.classList.contains(f);
+      g.hidden = !show;
+      if (show) total += g.querySelectorAll('li').length;
+    });
+    count.textContent = total + (f === 'all' ? ' skills in total' : ' skills');
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      apply(b.dataset.f);
+    });
+  });
+  apply('all');
+})();
+</script>
+</body>
+</html>
